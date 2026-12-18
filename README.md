@@ -1,0 +1,2 @@
+# cpp-projects
+So, hello reader. I just finished learning c++ and I want to post my small projects here so I can keep a track of what I'm doing in this coding language.
