@@ -3,3 +3,4 @@ So, hello reader. I just finished learning c++ and I want to post my small proje
 Day 1: Number Guessing Game.
 Day 2: Basic Atm Menu
 Day 3: Grade Analyzer & Basic Temperature Converter.
+Day 4: Tried to do a small Password checker project but since I was exhausted a bit couldn't figure it out. I'll do it tomorrow.
