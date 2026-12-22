@@ -4,3 +4,5 @@ Day 1: Number Guessing Game.
 Day 2: Basic Atm Menu
 Day 3: Grade Analyzer & Basic Temperature Converter.
 Day 4: Tried to do a small Password checker project but since I was exhausted a bit couldn't figure it out. I'll do it tomorrow.
+Day 5: Didn't feel like doing it cause of some personal problems.
+Day 6: Figured the vowel counter with Gemini's help.
