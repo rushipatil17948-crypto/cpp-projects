@@ -8,3 +8,4 @@ Day 5: Didn't feel like doing it cause of some personal problems.
 Day 6: Figured the vowel counter with Gemini's help.
 Day 7: I did some basic programs like simple calculator, Age checker and Basic coin flip but later on added my own twist on it about guessing the outcome and winning counter. Had to take some help from Gemini at the very end tho. Not proud of myself for it. 
 Day 8: Figured out what Vector is in c++. Also building a small budget tracker still need work tho.
+Day 9: Today was a bit better. I did 3 while loop small console program. I know I know not a very Coder of me but I had to do something to feel like I'm escaping the Tutorial Hell and Today's session feels like progress.
