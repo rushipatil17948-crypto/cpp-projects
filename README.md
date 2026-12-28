@@ -11,3 +11,4 @@ Day 8: Figured out what Vector is in c++. Also building a small budget tracker s
 Day 9: Today was a bit better. I did 3 while loop small console program. I know I know not a very Coder of me but I had to do something to feel like I'm escaping the Tutorial Hell and Today's session feels like progress.
 Day 10: I still think it's gonna take a while for me to escape Tutorial hell. Still did a Vector sum function with Gemini's help only when i need it tho and only asked for syntax cause i didn't knew it.
 Day 11: The day started off rough but the last problem solved was all on my own without depending on gemini. OK I need some help but I figured out everything else all on my own. I'm proud of myself for it.
+Day 12: I was kinda busy today okay I'm lying I was stressed about getting a job. I started a new To Do List console Program but I'm not feeling it. Did the basic skeleton structure tho.
