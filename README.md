@@ -12,4 +12,5 @@ Day 9: Today was a bit better. I did 3 while loop small console program. I know 
 Day 10: I still think it's gonna take a while for me to escape Tutorial hell. Still did a Vector sum function with Gemini's help only when i need it tho and only asked for syntax cause i didn't knew it.
 Day 11: The day started off rough but the last problem solved was all on my own without depending on gemini. OK I need some help but I figured out everything else all on my own. I'm proud of myself for it.
 Day 12: I was kinda busy today okay I'm lying I was stressed about getting a job. I started a new To Do List console Program but I'm not feeling it. Did the basic skeleton structure tho.
-Day 13: Remember the TO DO List Program. Yeah i completed it with some help with gemini but I did the heavy lifting.  Anyway I finished it midnight(Between day-12 and day-13).
+Day 13: Remember the TO DO List Program. Yeah i completed it with some help with gemini but I did the heavy lifting. Anyway I finished it midnight(Between day-12 and day-13).
+Day 13.5: I did another console program. It's a sentence letter counter and its space counter from a sentence. Not a very great one but had to make one.
