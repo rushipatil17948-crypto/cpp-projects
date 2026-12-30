@@ -17,7 +17,8 @@ int main(){
     }
 
     std::cout << count << '\n';
-    std::cout << count2 << '\n';
+    std::cout << count - count2 << '\n';
+    std::cout << count2 + count << '\n';
 
     return 0;
 }
