@@ -14,3 +14,4 @@ Day 11: The day started off rough but the last problem solved was all on my own 
 Day 12: I was kinda busy today okay I'm lying I was stressed about getting a job. I started a new To Do List console Program but I'm not feeling it. Did the basic skeleton structure tho.
 Day 13: Remember the TO DO List Program. Yeah i completed it with some help with gemini but I did the heavy lifting. Anyway I finished it midnight(Between day-12 and day-13).
 Day 13.5: I did another console program. It's a sentence letter counter and its space counter from a sentence. Not a very great one but had to make one.
+Day 14: What can I say? It's day 14 and I did updated my To Do List Program with a remove task feature I needed some help from Gemini and I also did a small character inspector program. I think I've figured out how can i escape this tutorial hell. It'll take some more time but I will escape it.
