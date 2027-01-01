@@ -16,3 +16,4 @@ Day 13: Remember the TO DO List Program. Yeah i completed it with some help with
 Day 13.5: I did another console program. It's a sentence letter counter and its space counter from a sentence. Not a very great one but had to make one.
 Day 14: What can I say? It's day 14 and I did updated my To Do List Program with a remove task feature I needed some help from Gemini and I also did a small character inspector program. I think I've figured out how can i escape this tutorial hell. It'll take some more time but I will escape it.
 Day 15: I updated my To Do List console Program since I wanted to learn a new concept in it. File Loading. To be honest I think I'll escape Tutorial hell If I keep at it. Happy new year 2027
+Day 16: I conquered file I/O. I did three problems of this topic. Feels like I'm starting to get te hang of it.
